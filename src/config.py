@@ -107,7 +107,7 @@ PROFILE_CONTEXT = [
 RELEVANCE_THRESHOLD = 0.65
 
 # Model to use for relevance scoring (fast and cheap)
-SCORING_MODEL = "claude-sonnet-5-5"
+SCORING_MODEL = "claude-sonnet-5-6"
 
 # Maximum articles to score in a single batch
 SCORING_BATCH_SIZE = 20
@@ -121,7 +121,7 @@ SCORING_MAX_TOKENS = 16000
 # =============================================================================
 
 # Model to use for digest generation (more capable for synthesis)
-DIGEST_MODEL = "claude-opus-5-5"
+DIGEST_MODEL = "claude-opus-5-6"
 
 # Maximum output tokens for the digest, including thinking (on by default)
 DIGEST_MAX_TOKENS = 16000
