@@ -97,7 +97,7 @@ class TestDigestWithThinking:
         writer = DigestWriter("key")
         writer.client = MagicMock()
         writer.client.messages.create.return_value = make_message(
-            [THINKING, text("# Digest")], model="claude-opus-5-5"
+            [THINKING, text("# Digest")], model="claude-opus-5-6"
         )
         article = make_articles(1)[0]
         digest = writer.generate_digest(
